@@ -21,7 +21,7 @@
     "verify:all": "npm run verify && npm run verify:safari"
   },
   "devDependencies": {
-    "@fontsource/geist": "5.3.0",
+    "@fontsource/geist": "6.0.0",
     "@fontsource/geist-mono": "5.3.0",
     "@types/chrome": "0.3.10",
     "esbuild": "0.28.2",
